@@ -14,7 +14,6 @@ package com.nhnacademy.thread;
 
 import lombok.extern.slf4j.Slf4j;
 
-import java.util.Objects;
 
 /**
  * 주어진 최대값까지 카운트를 증가시키는 스레드 클래스
