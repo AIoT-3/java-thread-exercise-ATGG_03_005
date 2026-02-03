@@ -14,9 +14,6 @@ package com.nhnacademy;
 
 import com.nhnacademy.livelock.Counter;
 
-import java.util.concurrent.locks.Lock;
-import java.util.concurrent.locks.ReentrantLock;
-
 /**
  * Hello world!
  *

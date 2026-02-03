@@ -19,11 +19,12 @@ import java.util.concurrent.locks.ReentrantLock;
 
 @Slf4j
 public class Counter {
-    private int count = 0;
     private final Lock lock = new ReentrantLock();
+    private int count = 0;
 
     public void increment() {
         while (true) {
+            // tryLock() >> 지정된 대기 시간 내에 락이 사용가능하고 현재 스레드가 인터럽트 되지 않은 경우 락을 획득합니다. 락을 사용할 수 있으면 이 메서드는 즉시 true를 반환하고 락을 사용할 수 없다면 현재 스레드는 다른 스레드가 현재 스레드를 인터럽트하고 락 획득 인터럽트가 지원되는 경우엔 트루를 반환함...?
             if (lock.tryLock()) {
                 try {
                     count++;
